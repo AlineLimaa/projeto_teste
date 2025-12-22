@@ -37,13 +37,13 @@ O objetivo principal deste estudo é realizar uma Análise Exploratória de Dado
 1. Clone do repositório:
 
     ```bash
-    git clone ENDERECO_DO_REPOSITORIO
+    git clone git@github.com:AlineLimaa/projeto_teste.git
 
 
-2. Crie um ambiente virtual para o seu projeto utilizando o gerenciador de ambientes de sua preferência:
+2. Crie um ambiente virtual para o seu projeto utilizando o `conda`:
 
    ```bash
-    conda env create -f ambiente.yml
+    conda env create -f ambiente.yml --name estatistica_diabetes
 
 3. Ative o ambiente:
 
