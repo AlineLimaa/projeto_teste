@@ -7,7 +7,7 @@ O Sistema de Vigilância de Fatores de Risco Comportamentais (BRFSS) é uma pesq
 O objetivo principal deste estudo é realizar uma Análise Exploratória de Dados (EDA) e análises estatísticas inferenciais para identificar padrões e associações entre fatores demográficos, socioeconômicos, comportamentais e de saúde relacionados ao diagnóstico de diabetes.
 
 <p align="center">
-  <img src="relatorios/imagens/diabetes.jpg" alt="Análise de Diabetes" width="600">
+  <img src="imagens/diabetes.jpg" alt="Análise de Diabetes" width="600">
 </p>
 
 ## Organização do projeto
