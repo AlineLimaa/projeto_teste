@@ -29,7 +29,7 @@ O objetivo principal deste estudo é realizar uma Análise Exploratória de Dado
 |
 ├── referencias        <- Dicionários de dados
 |
-├── imagens         <- Imagens utilizadas no projeto  
+├── imagens         <- Imagens utilizadas no projeto
 ```
 
 ## Configuração do ambiente
@@ -51,11 +51,44 @@ O objetivo principal deste estudo é realizar uma Análise Exploratória de Dado
     conda activate nome_do_ambiente
 
 
-## Um pouco mais sobre a base
+## A base contém variáveis relacionadas a
 
 O dicionário de dados completo pode ser consultado em: [Cline aqui](referencias/01_dicionario_de_dados.md).
 
+* Características demográficas
+* Condições socioeconômicas
+* Hábitos e comportamentos de saude
+* Doenças crônicas e comorbidades
+
+A variável alvo do projeto é o diagnóstico de diabetes.
+
+## Metodologia de Análise
+
+Foram realizadas as seguintes etapas:
+
+* Limpeza, tradução e padronização das variáveis
+* Identificação de variáveis binárias, categóricas e numéricas
+* Análise exploratória por meio de visualizações estratificadas pela variável alvo
+* Avaliação de assimetria (skewness) e normalidade das distribuições
+* Aplicação de testes estatísticos adequados:
+    * Kolmorogov-Smirnov
+    * Levene
+    * Teste t (para comparação)
+    * Mann-Whitney U
+    * Qui-quadrado de independência
+* Análise de correlação utilizando o coeficiente de Spearman
+* Visualização das correlações por meio de heatmap
+
 ## Resumo dos principais resultados
 
-A fazer
+* Foram identificadas diferenças estatisticamente significativas entre indivíduos com e sem diabetes em variáveis como idade, IMC e saúde geral.
 
+* As distribuições das variáveis numéricas apresentaram forte assimetria, justificando o uso de testes não paramétricos.
+
+* O teste do qui-quadrado indicou associação significativa entre o diagnóstico de diabetes e todas as variáveis categóricas analisadas, incluindo fatores socioeconômicos, comportamentais e de saúde.
+
+* Observou-se um gradiente socioeconômico consistente, com maior prevalência de diabetes em indivíduos com menor escolaridade e renda.
+
+* A análise de correlação de Spearman revelou, em sua maioria, correlações fracas a moderadas, com alguns indícios de relações estruturais entre variáveis categóricas.
+
+Os resultados reforçam a natureza multifatorial do diabetes e fornecem uma base consistente para etapas futuras de modelagem preditiva e seleção de variáveis.
